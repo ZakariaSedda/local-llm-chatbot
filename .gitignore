@@ -1,0 +1,31 @@
+# virtual envs
+.venv/
+.venv-1/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# huggingface cache (IMPORTANT)
+.cache/
+huggingface/
+
+# models and outputs (VERY IMPORTANT)
+outputs/
+models/
+checkpoints/
+data/
+datasets/
+
+# embeddings + indexes
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.index
+
+# logs
+*.log
+logs/

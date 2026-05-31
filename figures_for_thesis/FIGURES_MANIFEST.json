@@ -1,0 +1,16 @@
+{
+  "generated": [
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig01_pipeline_architecture.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig02_dataset_composition.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig03_language_distribution.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig04_training_loss.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig05_validation_loss.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig06_learning_rate.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig07_gradient_norm.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig08_final_metrics.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig09_qualitative_multilingual.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig10_ood_escalation_compliance.png",
+    "E:\\djezzy_chatbot_pipeline\\figures_for_thesis\\fig11_rag_corpus_statistics.png"
+  ],
+  "figures": []
+}
